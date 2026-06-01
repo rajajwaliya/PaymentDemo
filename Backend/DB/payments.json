@@ -1,0 +1,1187 @@
+{
+  "orders": [
+    {
+      "id": "order_SwGxWnQn5c4NFt",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_7BOXe9mNogrV",
+      "status": "paid",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780296276,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwGxWnQn5c4NFt",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_7BOXe9mNogrV",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T06:44:38.286Z",
+      "razorpayPaymentId": "pay_SwGyLvDSFtyiAY",
+      "razorpayPaymentStatus": "captured",
+      "updatedAt": "2026-06-01T06:45:46.910Z",
+      "paidAt": "2026-06-01T06:45:46.910Z"
+    },
+    {
+      "id": "order_SwGzIjzzBg6xE0",
+      "provider": "razorpay",
+      "amount": 120200,
+      "displayAmount": 1202,
+      "currency": "INR",
+      "receipt": "rcpt_n9aKfd4ppyYO",
+      "status": "failed",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "settlements",
+          "name": "Settlement Suite",
+          "subtitle": "Ledger, refunds, payouts, and reports",
+          "price": 999,
+          "image": "https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 120200,
+        "amount_due": 120200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780296377,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwGzIjzzBg6xE0",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_n9aKfd4ppyYO",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T06:46:17.897Z",
+      "razorpayPaymentId": "pay_SwGzSVSOLJREt4",
+      "razorpayPaymentStatus": "failed",
+      "updatedAt": "2026-06-01T06:46:56.695Z"
+    },
+    {
+      "id": "order_SwI5ACeXOzWL2b",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_Hnoyd4HTfExG",
+      "status": "paid",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780300231,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwI5ACeXOzWL2b",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_Hnoyd4HTfExG",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T07:50:33.351Z",
+      "razorpayPaymentId": "pay_SwI63ZFtBhW7Go",
+      "razorpayPaymentStatus": "captured",
+      "updatedAt": "2026-06-01T07:51:43.280Z",
+      "paidAt": "2026-06-01T07:51:43.280Z"
+    },
+    {
+      "id": "order_SwIIn4EvJ50gkW",
+      "provider": "razorpay",
+      "amount": 120200,
+      "displayAmount": 1202,
+      "currency": "INR",
+      "receipt": "rcpt_N9R7LJrH9isD",
+      "status": "paid",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "settlements",
+          "name": "Settlement Suite",
+          "subtitle": "Ledger, refunds, payouts, and reports",
+          "price": 999,
+          "image": "https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 120200,
+        "amount_due": 120200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780301005,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwIIn4EvJ50gkW",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_N9R7LJrH9isD",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T08:03:28.217Z",
+      "razorpayPaymentId": "pay_SwIIxixsUVORKw",
+      "razorpayPaymentStatus": "captured",
+      "updatedAt": "2026-06-01T08:03:54.987Z",
+      "paidAt": "2026-06-01T08:03:54.987Z"
+    },
+    {
+      "id": "order_SwIJN9GYRLlAru",
+      "provider": "razorpay",
+      "amount": 120200,
+      "displayAmount": 1202,
+      "currency": "INR",
+      "receipt": "rcpt_Y_Xci6roiRaF",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "settlements",
+          "name": "Settlement Suite",
+          "subtitle": "Ledger, refunds, payouts, and reports",
+          "price": 999,
+          "image": "https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 120200,
+        "amount_due": 120200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780301038,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwIJN9GYRLlAru",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_Y_Xci6roiRaF",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T08:04:01.262Z"
+    },
+    {
+      "id": "order_SwJgynradA8JiO",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_sk60eXciugVW",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780305901,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwJgynradA8JiO",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_sk60eXciugVW",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:25:03.705Z"
+    },
+    {
+      "id": "order_SwJhLpDxSqqDSh",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_lhLSVQ53IW9m",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780305922,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwJhLpDxSqqDSh",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_lhLSVQ53IW9m",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:25:24.752Z"
+    },
+    {
+      "id": "order_SwJjWmlFvKFAaq",
+      "provider": "razorpay",
+      "amount": 96200,
+      "displayAmount": 962,
+      "currency": "INR",
+      "receipt": "rcpt_l1PBGfa0vNQr",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 96200,
+        "amount_due": 96200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780306046,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwJjWmlFvKFAaq",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_l1PBGfa0vNQr",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:27:28.409Z"
+    },
+    {
+      "id": "order_SwJkXSfhrTD5Be",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_g9QdoHz9pHna",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780306103,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwJkXSfhrTD5Be",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_g9QdoHz9pHna",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:28:25.805Z"
+    },
+    {
+      "id": "order_SwJo5kOnEYOAGf",
+      "provider": "razorpay",
+      "amount": 96200,
+      "displayAmount": 962,
+      "currency": "INR",
+      "receipt": "rcpt_-uktubkRsFMe",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 96200,
+        "amount_due": 96200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780306305,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwJo5kOnEYOAGf",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_-uktubkRsFMe",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:31:47.885Z"
+    },
+    {
+      "id": "order_SwJq2lFZbipltJ",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_qNp5jfmjqDDC",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780306416,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwJq2lFZbipltJ",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_qNp5jfmjqDDC",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:33:38.487Z"
+    },
+    {
+      "id": "order_SwJr08BoqvDGdW",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_2tx-jiiDREZq",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780306470,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwJr08BoqvDGdW",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_2tx-jiiDREZq",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:34:32.881Z"
+    },
+    {
+      "id": "order_SwJwa787BsG66B",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_0Rf_n5TXdBEc",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780306787,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwJwa787BsG66B",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_0Rf_n5TXdBEc",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:39:49.830Z"
+    },
+    {
+      "id": "order_SwJxSKucIhlWmW",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_ad_Nuo-PTLhY",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780306837,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwJxSKucIhlWmW",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_ad_Nuo-PTLhY",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:40:39.524Z"
+    },
+    {
+      "id": "order_SwJzT5jftp2eIm",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_VfirwChTNzvJ",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780306951,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwJzT5jftp2eIm",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_VfirwChTNzvJ",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:42:33.785Z"
+    },
+    {
+      "id": "order_SwK066bgBZfJKD",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_di63AXSjXdTH",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780306987,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwK066bgBZfJKD",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_di63AXSjXdTH",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:43:09.527Z"
+    },
+    {
+      "id": "order_SwK4n3VYloO00n",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_jeyl3-5bDveO",
+      "status": "created",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780307253,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwK4n3VYloO00n",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_jeyl3-5bDveO",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:47:36.105Z"
+    },
+    {
+      "id": "order_SwK5Knw1JuXhpp",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "receipt": "rcpt_sYuPLauzGxVy",
+      "status": "paid",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "cartItems": [
+        {
+          "id": "starter",
+          "name": "Gateway Starter",
+          "subtitle": "Hosted checkout, payment links, and UPI",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "risk",
+          "name": "Risk Shield",
+          "subtitle": "Fraud checks and smart routing rules",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
+        }
+      ],
+      "razorpayOrder": {
+        "amount": 156200,
+        "amount_due": 156200,
+        "amount_paid": 0,
+        "attempts": 0,
+        "created_at": 1780307284,
+        "currency": "INR",
+        "entity": "order",
+        "id": "order_SwK5Knw1JuXhpp",
+        "notes": {
+          "app": "NexaPay demo",
+          "customerEmail": "raj@example.com",
+          "customerName": "Raj Merchant"
+        },
+        "offer_id": null,
+        "receipt": "rcpt_sYuPLauzGxVy",
+        "status": "created"
+      },
+      "createdAt": "2026-06-01T09:48:07.175Z",
+      "razorpayPaymentId": "pay_SwK5VpgPwBrekV",
+      "razorpayPaymentStatus": "captured",
+      "updatedAt": "2026-06-01T09:48:37.453Z",
+      "paidAt": "2026-06-01T09:48:37.453Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_SwGyLvDSFtyiAY",
+      "orderId": "order_SwGxWnQn5c4NFt",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "method": "netbanking",
+      "status": "captured",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "email": "raj@example.com",
+      "contact": "+918980098871",
+      "fee": 3686,
+      "tax": 562,
+      "errorCode": null,
+      "errorDescription": null,
+      "capturedAt": "2026-06-01T06:45:46.910Z",
+      "razorpayPayment": {
+        "id": "pay_SwGyLvDSFtyiAY",
+        "entity": "payment",
+        "amount": 156200,
+        "currency": "INR",
+        "status": "captured",
+        "order_id": "order_SwGxWnQn5c4NFt",
+        "invoice_id": null,
+        "international": false,
+        "method": "netbanking",
+        "amount_refunded": 0,
+        "refund_status": null,
+        "captured": true,
+        "description": "Razorpay test payment",
+        "card_id": null,
+        "bank": "AIRP",
+        "wallet": null,
+        "vpa": null,
+        "email": "raj@example.com",
+        "contact": "+918980098871",
+        "notes": {
+          "customerName": "Raj Merchant",
+          "customerEmail": "raj@example.com",
+          "app": "NexaPay demo",
+          "receipt": "rcpt_7BOXe9mNogrV",
+          "source": "NexaPay React demo"
+        },
+        "fee": 3686,
+        "tax": 562,
+        "error_code": null,
+        "error_description": null,
+        "error_source": null,
+        "error_step": null,
+        "error_reason": null,
+        "acquirer_data": {
+          "bank_transaction_id": "6338179"
+        },
+        "created_at": 1780296323
+      },
+      "updatedAt": "2026-06-01T06:45:46.910Z",
+      "razorpaySignature": "00008c4c8b0e60cd5abcaa774a4c3031368dbb424503efe92f751b1b566a3ad6"
+    },
+    {
+      "id": "pay_SwGzSVSOLJREt4",
+      "orderId": "order_SwGzIjzzBg6xE0",
+      "provider": "razorpay",
+      "amount": 120200,
+      "displayAmount": 1202,
+      "currency": "INR",
+      "method": "netbanking",
+      "status": "failed",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "email": "raj@example.com",
+      "contact": "+918980098871",
+      "fee": null,
+      "tax": null,
+      "errorCode": "BAD_REQUEST_ERROR",
+      "errorDescription": "Your payment didn't go through as it was declined by the bank. Try another payment method or contact your bank.",
+      "failedAt": "2026-06-01T06:46:56.695Z",
+      "razorpayPayment": {
+        "id": "pay_SwGzSVSOLJREt4",
+        "entity": "payment",
+        "amount": 120200,
+        "currency": "INR",
+        "status": "failed",
+        "order_id": "order_SwGzIjzzBg6xE0",
+        "invoice_id": null,
+        "international": false,
+        "method": "netbanking",
+        "amount_refunded": 0,
+        "refund_status": null,
+        "captured": false,
+        "description": "Razorpay test payment",
+        "card_id": null,
+        "bank": "CNRB",
+        "wallet": null,
+        "vpa": null,
+        "email": "raj@example.com",
+        "contact": "+918980098871",
+        "notes": {
+          "customerName": "Raj Merchant",
+          "customerEmail": "raj@example.com",
+          "app": "NexaPay demo",
+          "receipt": "rcpt_n9aKfd4ppyYO",
+          "source": "NexaPay React demo"
+        },
+        "fee": null,
+        "tax": null,
+        "error_code": "BAD_REQUEST_ERROR",
+        "error_description": "Your payment didn't go through as it was declined by the bank. Try another payment method or contact your bank.",
+        "error_source": "bank",
+        "error_step": "payment_authorization",
+        "error_reason": "payment_failed",
+        "acquirer_data": {
+          "bank_transaction_id": null
+        },
+        "created_at": 1780296386
+      },
+      "updatedAt": "2026-06-01T06:46:56.695Z"
+    },
+    {
+      "id": "pay_SwI63ZFtBhW7Go",
+      "orderId": "order_SwI5ACeXOzWL2b",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "method": "wallet",
+      "status": "captured",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "email": "raj@example.com",
+      "contact": "+918980098871",
+      "fee": 3686,
+      "tax": 562,
+      "errorCode": null,
+      "errorDescription": null,
+      "capturedAt": "2026-06-01T07:51:43.280Z",
+      "razorpayPayment": {
+        "id": "pay_SwI63ZFtBhW7Go",
+        "entity": "payment",
+        "amount": 156200,
+        "currency": "INR",
+        "status": "captured",
+        "order_id": "order_SwI5ACeXOzWL2b",
+        "invoice_id": null,
+        "international": false,
+        "method": "wallet",
+        "amount_refunded": 0,
+        "refund_status": null,
+        "captured": true,
+        "description": "Razorpay test payment",
+        "card_id": null,
+        "bank": null,
+        "wallet": "mobikwik",
+        "vpa": null,
+        "email": "raj@example.com",
+        "contact": "+918980098871",
+        "notes": {
+          "customerName": "Raj Merchant",
+          "customerEmail": "raj@example.com",
+          "app": "NexaPay demo",
+          "receipt": "rcpt_Hnoyd4HTfExG",
+          "source": "NexaPay React demo"
+        },
+        "fee": 3686,
+        "tax": 562,
+        "error_code": null,
+        "error_description": null,
+        "error_source": null,
+        "error_step": null,
+        "error_reason": null,
+        "acquirer_data": {
+          "transaction_id": null
+        },
+        "created_at": 1780300282
+      },
+      "updatedAt": "2026-06-01T07:51:43.280Z",
+      "razorpaySignature": "dc42a6780a32139c1d0a0376c7c995f1a10b1fe41953028d5606d371a2207aa7"
+    },
+    {
+      "id": "pay_SwIIxixsUVORKw",
+      "orderId": "order_SwIIn4EvJ50gkW",
+      "provider": "razorpay",
+      "amount": 120200,
+      "displayAmount": 1202,
+      "currency": "INR",
+      "method": "netbanking",
+      "status": "captured",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "email": "raj@example.com",
+      "contact": "+918980098871",
+      "fee": 2836,
+      "tax": 432,
+      "errorCode": null,
+      "errorDescription": null,
+      "capturedAt": "2026-06-01T08:03:54.987Z",
+      "razorpaySignature": "15cef658312f22f3ebf92621a7432078c663a525dc8f58a74085c1d7e40477d3",
+      "razorpayPayment": {
+        "id": "pay_SwIIxixsUVORKw",
+        "entity": "payment",
+        "amount": 120200,
+        "currency": "INR",
+        "status": "captured",
+        "order_id": "order_SwIIn4EvJ50gkW",
+        "invoice_id": null,
+        "international": false,
+        "method": "netbanking",
+        "amount_refunded": 0,
+        "refund_status": null,
+        "captured": true,
+        "description": "Razorpay test payment",
+        "card_id": null,
+        "bank": "PUNB_R",
+        "wallet": null,
+        "vpa": null,
+        "email": "raj@example.com",
+        "contact": "+918980098871",
+        "notes": {
+          "customerName": "Raj Merchant",
+          "customerEmail": "raj@example.com",
+          "app": "NexaPay demo",
+          "receipt": "rcpt_N9R7LJrH9isD",
+          "source": "NexaPay React demo"
+        },
+        "fee": 2836,
+        "tax": 432,
+        "error_code": null,
+        "error_description": null,
+        "error_source": null,
+        "error_step": null,
+        "error_reason": null,
+        "acquirer_data": {
+          "bank_transaction_id": "5530038"
+        },
+        "created_at": 1780301015
+      },
+      "updatedAt": "2026-06-01T08:03:54.987Z"
+    },
+    {
+      "id": "pay_SwK5VpgPwBrekV",
+      "orderId": "order_SwK5Knw1JuXhpp",
+      "provider": "razorpay",
+      "amount": 156200,
+      "displayAmount": 1562,
+      "currency": "INR",
+      "method": "wallet",
+      "status": "captured",
+      "customer": {
+        "name": "Raj Merchant",
+        "email": "raj@example.com",
+        "phone": "9876543210"
+      },
+      "email": "raj@example.com",
+      "contact": "+918980098871",
+      "fee": 3686,
+      "tax": 562,
+      "errorCode": null,
+      "errorDescription": null,
+      "capturedAt": "2026-06-01T09:48:37.453Z",
+      "razorpaySignature": "642cc6e08d159779ad84736c923fe67c81edba46487dfbb5f52a49a000cf2e64",
+      "razorpayPayment": {
+        "id": "pay_SwK5VpgPwBrekV",
+        "entity": "payment",
+        "amount": 156200,
+        "currency": "INR",
+        "status": "captured",
+        "order_id": "order_SwK5Knw1JuXhpp",
+        "invoice_id": null,
+        "international": false,
+        "method": "wallet",
+        "amount_refunded": 0,
+        "refund_status": null,
+        "captured": true,
+        "description": "Razorpay test payment",
+        "card_id": null,
+        "bank": null,
+        "wallet": "mobikwik",
+        "vpa": null,
+        "email": "raj@example.com",
+        "contact": "+918980098871",
+        "notes": {
+          "customerName": "Raj Merchant",
+          "customerEmail": "raj@example.com",
+          "app": "NexaPay demo",
+          "receipt": "rcpt_sYuPLauzGxVy",
+          "source": "NexaPay React demo"
+        },
+        "fee": 3686,
+        "tax": 562,
+        "error_code": null,
+        "error_description": null,
+        "error_source": null,
+        "error_step": null,
+        "error_reason": null,
+        "acquirer_data": {
+          "transaction_id": null
+        },
+        "created_at": 1780307295
+      },
+      "updatedAt": "2026-06-01T09:48:37.453Z"
+    }
+  ],
+  "webhookEvents": []
+}
